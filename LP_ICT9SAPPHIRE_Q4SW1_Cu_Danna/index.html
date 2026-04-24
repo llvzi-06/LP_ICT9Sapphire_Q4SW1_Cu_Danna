@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+    body{background-color: rgb(229, 205, 175);
+    
+    }
+
+    form{padding:20px;
+        background-color: rgb(242, 227, 210);
+        border-radius: 10px;
+        text-align: center;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        max-width: 300px;
+        }
+
+        input{ border-radius: 5px;
+            border: 1px solid #ccc;
+            padding: 5px;
+                }
+
+       img { border-radius: 50%;
+            margin-bottom: 10px;
+            }
+
+    </style>
+</head>
+<body>
+
+
+    <form onsubmit="authenticate()">
+
+        <img src="yoink.png" alt="Login Image" width="100" height="100">
+        <h2>Login</h2>
+        <input type ="text" id="uname" placeholder="Username">
+        <input type = "password" id="password" placeholder="Password">
+        <label><input type ="checkbox" id="remember"> Stay Logged in?</label>
+    <button type="submit" value="LogIn">Login</button>
+    </form>
+    
+ <script>
+    function authenticate(){
+        var sapphire1 = document.getElementById("uname");
+        var sapphire2 = document.getElementById("password");
+       if(sapphire1.value === 'janedoe' && sapphire2.value === 'secret'){
+        alert("Welcome " + sapphire1.value);
+       } else {
+        alert("Incorrect username/password");
+       }
+    }
+ </script>
+
+
+</body>
+</html>
